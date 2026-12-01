@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" font-family="Segoe UI, system-ui, sans-serif">
+  <rect width="900" height="380" rx="10" fill="#0d1117"/>
+  <text x="24" y="34" fill="#f0f6fc" font-size="16" font-weight="600">Linha do tempo do ciclo de 12 s (takeoff.svg)</text>
+  <!-- eixo: x = 200 + pct*6.6 -->
+  <g fill="#8b949e" font-size="11" text-anchor="middle"><text x="200" y="62">0s</text><text x="310" y="62">2s</text><text x="420" y="62">4s</text><text x="530" y="62">6s</text><text x="640" y="62">8s</text><text x="750" y="62">10s</text><text x="860" y="62">12s</text></g>
+  <g stroke="#21262d"><line x1="200" y1="70" x2="200" y2="350"/><line x1="310" y1="70" x2="310" y2="350"/><line x1="420" y1="70" x2="420" y2="350"/><line x1="530" y1="70" x2="530" y2="350"/><line x1="640" y1="70" x2="640" y2="350"/><line x1="750" y1="70" x2="750" y2="350"/><line x1="860" y1="70" x2="860" y2="350"/></g>
+  <g font-size="13" fill="#c9d1d9">
+    <text x="24" y="94">Digitação do comando</text>
+    <text x="24" y="130">Avião parado</text>
+    <text x="24" y="166">Corrida na pista</text>
+    <text x="24" y="202">Rotação / decolagem</text>
+    <text x="24" y="238">Subida até sair da tela</text>
+    <text x="24" y="274">Trem de pouso visível</text>
+    <text x="24" y="310">Escapamento ≈≈ / rastro</text>
+    <text x="24" y="346">Mensagem "✓ wheels up"</text>
+  </g>
+  <g>
+    <rect x="200" y="82" width="59" height="16" rx="4" fill="#58a6ff"/>   <!-- 0-9% -->
+    <rect x="200" y="118" width="66" height="16" rx="4" fill="#484f58"/>  <!-- 0-10% -->
+    <rect x="266" y="154" width="251" height="16" rx="4" fill="#3fb950"/> <!-- 10-48% -->
+    <rect x="517" y="190" width="53" height="16" rx="4" fill="#f0883e"/>  <!-- 48-56% -->
+    <rect x="570" y="226" width="145" height="16" rx="4" fill="#d29922"/> <!-- 56-78% -->
+    <rect x="200" y="262" width="343" height="16" rx="4" fill="#8b949e"/> <!-- 0-52% -->
+    <rect x="279" y="298" width="436" height="7" rx="3" fill="#a371f7"/>  <!-- exhaust 12-78% -->
+    <rect x="583" y="307" width="132" height="7" rx="3" fill="#db61a2"/>  <!-- trail 58-76% -->
+    <rect x="741" y="334" width="99" height="16" rx="4" fill="#3fb950"/>  <!-- 82-97% -->
+  </g>
+  <g font-size="10" fill="#0d1117" font-weight="600">
+    <text x="206" y="94">0–9%</text><text x="272" y="166">10–48% · acelera</text><text x="521" y="202">48–56%</text>
+    <text x="576" y="238">56–78%</text><text x="206" y="274">0–52% (some em 55%)</text><text x="747" y="346">82–97%</text>
+  </g>
+  <g font-size="10" fill="#8b949e"><text x="720" y="304">escape 12–78%</text><text x="720" y="315">rastro 58–76%</text></g>
+</svg>
