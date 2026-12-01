@@ -23,9 +23,5 @@
 </p>
 
 <p align="center">
-  📘 <a href="https://github.com/aeroflow846-GPI/aeroflow846-GPI/blob/main/docs/DOCUMENTACAO.md"><b>Documentação completa do projeto</b></a>
-</p>
-
-<p align="center">
   <i>Preparando para a decolagem... 🛫</i>
 </p>
